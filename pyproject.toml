@@ -5,7 +5,24 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "python-intermediate-inflammation"
 version = "0.0.0"
+authors = [
+  { name="Example Author", email="author@example.com" },
+]
+description = "A small example package"
+readme = "README.md"
 requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+license = "MIT"
+license-files = ["LICEN[CS]E*"]
+
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=2.0.2",
+    "pandas>=2.3.3",
+]
 
 [tool.setuptools]
 packages = ["inflammation"]
